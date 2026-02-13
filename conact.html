@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact – The Lorem Ipsum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Exo+2:wght@400;600&family=Teko:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-contact">
+  <header class="site-header">
+    <div class="container">
+      <h1>Contact – The Lorem Ipsum</h1>
+      <nav class="tabs">
+        <a class="tab" href="index.html">Headlines</a>
+        <a class="tab active" href="conact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container contact">
+    <section class="panel">
+      <h3 class="panel-title">Personalia</h3>
+
+      <label for="name">Name</label>
+      <input id="name" type="text" />
+
+      <label for="email">Email</label>
+      <input id="email" type="email" />
+
+      <label for="county">County</label>
+      <select id="county">
+        <option selected>(select one)</option>
+        <option>Stockholm</option>
+        <option>Skåne</option>
+        <option>Västra Götaland</option>
+        <option>Uppsala</option>
+      </select>
+    </section>
+
+    <section class="panel">
+      <h3 class="panel-title">Select</h3>
+
+      <fieldset class="group">
+        <legend>What department do you want to contact?</legend>
+        <label class="check"><input type="checkbox" /> News</label>
+        <label class="check"><input type="checkbox" /> Sports</label>
+      </fieldset>
+
+      <fieldset class="group">
+        <legend>Do you want a replay?</legend>
+        <label class="radio"><input name="replay" type="radio" /> Yes</label>
+        <label class="radio"><input name="replay" type="radio" /> No</label>
+      </fieldset>
+    </section>
+
+    <div class="actions">
+      <button class="btn-primary">Submit</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <span class="sun" aria-hidden="true">☀️</span>
+      <span>London 19°</span>
+    </div>
+  </footer>
+</body>
+</html>
